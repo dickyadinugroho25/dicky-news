@@ -1,0 +1,19 @@
+<body>
+  <div id="detail"></div>
+
+  <script>
+    const news = JSON.parse(
+      localStorage.getItem('selectedNews')
+    )
+
+    document.getElementById('detail').innerHTML = `
+      <img src="${news.image}">
+      <h1>${news.title}</h1>
+      <p>${news.description}</p>
+
+      <a href="${news.link}" target="_blank">
+        Baca Sumber Asli
+      </a>
+    `
+  </script>
+</body>
